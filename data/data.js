@@ -1,12 +1,12 @@
-// Manual content snapshot. Edit here to update. Last verified 2026-12-07
+// Manual content snapshot. Edit here to update. Last verified 2026-12-08
 window.OW_DATA={
- "lastVerified": "2026-12-07",
- "snapshotNote": "All content is a manual snapshot verified on 2026-12-07. It does not update automatically.",
+ "lastVerified": "2026-12-08",
+ "snapshotNote": "All content is a manual snapshot verified on 2026-12-08. It does not update automatically.",
  "season": {
   "name": "Reign of Talon – Season 5: A Grim Doctrine",
   "start": "2026-10-06",
   "end": null,
-  "endNote": "Blizzard officially says Season 6: Chasing Shadows launches December 8, 2026 (official @PlayOverwatch post, Dec 1 2026), bringing new Damage hero Hudson. No launch time has been announced; the countdown assumes 11 AM PT and is unverified.",
+  "endNote": "Blizzard officially says Season 6: Chasing Shadows launches December 8, 2026 at 11 AM PT (official @PlayOverwatch post, Dec 7 2026), bringing new Damage hero Hudson.",
   "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
   "highlights": [
    "New Support hero: Doctrine",
@@ -20,9 +20,9 @@ window.OW_DATA={
   {
    "name": "Season 6: Chasing Shadows launch (Hudson)",
    "date": "2026-12-08T11:00:00-08:00",
-   "verified": false,
-   "note": "Date is official (@PlayOverwatch, Dec 1 2026): Season 6 launches Dec 8 with new Damage hero Hudson. Launch time is not announced; 11 AM PT is assumed. Hero trailer Dec 3 9 AM PT, motion comic Dec 4, gameplay trailer Dec 5 during OWCS World Finals, launch trailer Dec 7 (per esports.gg).",
-   "url": "https://x.com/PlayOverwatch/status/2127812346294710699"
+   "verified": true,
+   "note": "Date and time are official: @PlayOverwatch (Dec 7 2026) says Season 6 launches December 8 at 11 AM PT, with new Damage hero Hudson. Hero trailer Dec 3 9 AM PT, motion comic Dec 4, gameplay trailer Dec 5 during OWCS World Finals, launch trailer Dec 7 (per esports.gg).",
+   "url": "https://x.com/PlayOverwatch/status/2130067455452078229"
   },
   {
    "name": "Overwatch Spotlight",
@@ -32,35 +32,64 @@ window.OW_DATA={
    "url": "https://news.blizzard.com/en-us/article/24301453/everything-announced-at-blizzcon-2026-opening-ceremony/"
   },
   {
-   "name": "Taking Reign event",
+   "name": "Winter Wanderland",
    "date": null,
    "verified": true,
-   "note": "November 3 through December 7, 2026: the five-week Reign of Talon finale event with a 24-tier Event Pass (official S5 Midcycle post and Nov 3 patch notes). End time not stated.",
-   "url": "https://overwatch.blizzard.com/en-us/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown/"
+   "note": "Hudson-centered meta event, December 8, 2026 to January 4, 2027. Complete Hometown Heroic community challenges to earn Coupons for the Merry Market Bodega; rewards include a Legendary Bastion winter recolor. Progress also unlocks Hudson’s Block Reports audio stories (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
   },
   {
-   "name": "Excavation Initiative",
+   "name": "Mischief & Magic Wonderland",
    "date": null,
    "verified": true,
-   "note": "Back November 3 through December 7, 2026: weekly digs earn Loot Boxes (official S5 Midcycle post, Nov 3 2026). End time not stated.",
-   "url": "https://overwatch.blizzard.com/en-us/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown/"
+   "note": "Returns December 8, 2026 to January 4, 2027 with a refreshed, more randomized prop list. Playing it also earns Winter Wanderland Coupons (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
   },
   {
-   "name": "Black Friday Vault Sale",
+   "name": "Happy Holidays event",
    "date": null,
    "verified": true,
-   "note": "Curated cosmetic bundles, November 3 through December 7, 2026 (official S5 Midcycle post, Nov 3 2026).",
-   "url": "https://overwatch.blizzard.com/en-us/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown/"
+   "note": "Bonus event December 22, 2026 to January 4, 2027. Daily event challenges award a Legendary Loot Box, 3 Epic Loot Boxes, and 8 standard Loot Boxes (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
   },
   {
-   "name": "OWCS World Finals Cheer Rally",
+   "name": "Holiday Vault Sale",
    "date": null,
    "verified": true,
-   "note": "Official sources disagree: the Nov 3 patch notes say challenges run November 24 to December 7 (watch rewards December 2 to 6), while the S5 Midcycle post says December 3 to 7, 2026.",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/"
+   "note": "December 8, 2026 to January 11, 2027 (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
+  },
+  {
+   "name": "Battle.net 30th Anniversary Sale",
+   "date": null,
+   "verified": true,
+   "note": "December 17, 2026 to January 5, 2027 (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
+  },
+  {
+   "name": "Maximillien’s Vault",
+   "date": null,
+   "verified": true,
+   "note": "December 22 to 28, 2026 (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
   }
  ],
  "drives": [
+  {
+   "id": "team-drive-jan-2027",
+   "name": "Team Drives (January 2027)",
+   "kind": "Team Drive",
+   "desc": "Blizzard says Team Drives are back from January 14 to 17, 2027.",
+   "officialDates": "January 14 to 17, 2027",
+   "start": "2027-01-14T11:00:00-08:00",
+   "end": "2027-01-17T11:00:00-08:00",
+   "verified": false,
+   "assumption": "Blizzard gave dates only (January 14 to 17, 2027), with no start or end time or time zone. The 11 AM PT (PST) start and end are assumed from the first Drive with official times (Sept 4 to 7, 2026, 11 AM PT to 11 AM PT). The in-game timer is the final word.",
+   "note": "",
+   "source": "Blizzard: Crack the Case in Overwatch Season 6: Chasing Shadows",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
+   "published": "2026-12-07"
+  },
   {
    "id": "comp-drive-s5-dec-2026",
    "name": "Competitive Drives (Season 5)",
@@ -171,6 +200,26 @@ window.OW_DATA={
   "Custom game"
  ],
  "news": [
+  {
+   "id": "s6-overview-1207",
+   "type": "event",
+   "title": "Season 6: Chasing Shadows overview: Hudson, Winter Wanderland, 6v6 mini-season, and holiday events",
+   "date": "2026-12-07",
+   "summary": "Blizzard's Season 6 overview says Season 6: Chasing Shadows launches December 8 with new Damage hero Hudson. It lists Winter Wanderland, a Hudson-centered meta event from December 8 to January 4; Mischief & Magic Wonderland returning December 8 to January 4 with a refreshed prop list; a bonus Happy Holidays event from December 22 to January 4 with Loot Boxes from daily challenges; a four-week 6v6 Role Queue Competitive mini-season with a dedicated 6v6 balance patch; a Blizzard World rework that adds Blackheart’s Revenge; Mythic Shadow Chrysalis Ashe and Zarya’s first Mythic weapon, Nova Reactor; the Holiday Vault Sale December 8 to January 11; the Battle.net 30th Anniversary Sale December 17 to January 5; Maximillien’s Vault December 22 to 28; and Team Drives back January 14 to 17. @PlayOverwatch said Season 6 launches at 11 AM PT on December 8.",
+   "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
+   "source": "Blizzard (official, Dec 7 2026); launch time from @PlayOverwatch (official, Dec 7 2026 PT): https://x.com/PlayOverwatch/status/2130067455452078229",
+   "heroes": []
+  },
+  {
+   "id": "contenders-2027",
+   "type": "esports",
+   "title": "Contenders returns in 2027; Contenders Gauntlet feeds into OWCS",
+   "date": "2026-12-06",
+   "summary": "The official Overwatch Esports account said Contenders is back in 2027, running in parallel to FACEIT to strengthen Tier 2. FACEIT Master Division feeds into the Contenders Gauntlet, which plays like a longer, stronger promotion/relegation tournament, and the top Gauntlet teams qualify directly into OWCS 2027. Asia and China will run their own Contenders Gauntlet before Stage 1, then compete and qualify for cross-regional tournaments in summer and fall. On Dec 7 the account posted the 2027 Esports Announcement video from the OWCS World Finals.",
+   "url": "https://x.com/OW_Esports/status/2129505616544874831",
+   "source": "@OW_Esports on X (official, Dec 6 2026 PT); Asia and China schedule: https://x.com/OW_Esports/status/2129506578290340248; Dec 7 announcement video post: https://x.com/OW_Esports/status/2130046089399259173",
+   "heroes": []
+  },
   {
    "id": "owcs-world-finals-2026-t1",
    "type": "esports",
@@ -590,7 +639,7 @@ window.OW_DATA={
    "players": "Teams (see listing)",
    "desc": "Genji-based ball game: deflect the ball toward the opposing goal.",
    "source": "https://workshop.codes/11M60",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -602,7 +651,7 @@ window.OW_DATA={
    "players": "See listing",
    "desc": "Community ball-sport variant listed under Genji Ball searches.",
    "source": "https://workshop.codes/3XJAM",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -614,7 +663,7 @@ window.OW_DATA={
    "players": "See listing",
    "desc": "Ball-sport custom game listed on workshop.codes.",
    "source": "https://workshop.codes/49054",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -626,7 +675,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "Classic chaos: a lobby of Roadhogs hooking each other toward a pit.",
    "source": "https://workshop.codes/02Q8B",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -638,7 +687,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "A 2026 take on the 12 Hooks formula.",
    "source": "https://workshop.codes/A72HH",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -650,7 +699,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "Lúcio boop variant of the hook-pit concept.",
    "source": "https://workshop.codes/6W6RS",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -662,7 +711,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course built on Ilios.",
    "source": "https://workshop.codes/0M3ZJ",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -674,7 +723,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course on Lijiang Tower.",
    "source": "https://workshop.codes/5XSV1",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -686,7 +735,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course on Petra.",
    "source": "https://workshop.codes/8SVD1",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -698,7 +747,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour on the Hanaoka map.",
    "source": "https://workshop.codes/9AE84",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -710,7 +759,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Movement-ability parkour challenges.",
    "source": "https://workshop.codes/6PVCT",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -722,7 +771,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Mix of aim targets and parkour jumps.",
    "source": "https://workshop.codes/2587X",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -734,7 +783,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Aim drills with configurable targets.",
    "source": "https://workshop.codes/12621",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -746,7 +795,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Popular community aim trainer.",
    "source": "https://workshop.codes/23VM2",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -758,7 +807,7 @@ window.OW_DATA={
    "players": "Solo / FFA",
    "desc": "Arena for hitscan practice.",
    "source": "https://workshop.codes/28X0X",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -770,7 +819,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Lightweight aim warm-up.",
    "source": "https://workshop.codes/37M8D",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -782,7 +831,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Projectile practice tuned for Wuyang.",
    "source": "https://workshop.codes/4JFM3",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -794,7 +843,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Practice hook timing.",
    "source": "https://workshop.codes/5H7SZ",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -806,7 +855,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Hide-and-seek party mode.",
    "source": "https://workshop.codes/2090H",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -818,7 +867,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Hide-and-seek variant.",
    "source": "https://workshop.codes/5PA1Y",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -830,7 +879,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Prop-hunt style hide-and-seek.",
    "source": "https://workshop.codes/9JD5G",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -842,7 +891,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Chase-style party mode.",
    "source": "https://workshop.codes/AJJY6",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -854,7 +903,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Dodgeball-like party game.",
    "source": "https://workshop.codes/1RGTB",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -866,7 +915,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Casino minigames, built for chilling between matches.",
    "source": "https://workshop.codes/2A6CA",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   }
