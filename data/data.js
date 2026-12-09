@@ -1,29 +1,22 @@
-// Manual content snapshot. Edit here to update. Last verified 2026-12-08
+// Manual content snapshot. Edit here to update. Last verified 2026-12-09
 window.OW_DATA={
- "lastVerified": "2026-12-08",
- "snapshotNote": "All content is a manual snapshot verified on 2026-12-08. It does not update automatically.",
+ "lastVerified": "2026-12-09",
+ "snapshotNote": "All content is a manual snapshot verified on 2026-12-09. It does not update automatically.",
  "season": {
-  "name": "Reign of Talon – Season 5: A Grim Doctrine",
-  "start": "2026-10-06",
+  "name": "Season 6: Chasing Shadows",
+  "start": "2026-12-08",
   "end": null,
-  "endNote": "Blizzard officially says Season 6: Chasing Shadows launches December 8, 2026 at 11 AM PT (official @PlayOverwatch post, Dec 7 2026), bringing new Damage hero Hudson.",
-  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
+  "endNote": "No next-season date has been announced. The current season, Season 6: Chasing Shadows, launched December 8, 2026 at 11 AM PT with new Damage hero Hudson (official @PlayOverwatch post, Dec 7 2026), and Blizzard hasn't announced when it ends.",
+  "source": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/",
   "highlights": [
-   "New Support hero: Doctrine",
-   "New Escort map: Watchpoint: Grímsvötn",
-   "Sombra moved to Support; Roadhog rework",
-   "Unvaulted Battle Passes",
-   "Top 500 now sorted by Rank"
+   "New Damage hero: Hudson (Specialist)",
+   "Four-week 6v6 Role Queue Competitive mini-season (through January 4), with a separate 6v6 balance patch",
+   "Reworked Blizzard World, featuring Blackheart’s Revenge",
+   "Winter Wanderland and Mischief & Magic Wonderland (through January 4)",
+   "Mythic Shadow Chrysalis Ashe hero skin and Zarya’s first Mythic weapon, Nova Reactor"
   ]
  },
  "events": [
-  {
-   "name": "Season 6: Chasing Shadows launch (Hudson)",
-   "date": "2026-12-08T11:00:00-08:00",
-   "verified": true,
-   "note": "Date and time are official: @PlayOverwatch (Dec 7 2026) says Season 6 launches December 8 at 11 AM PT, with new Damage hero Hudson. Hero trailer Dec 3 9 AM PT, motion comic Dec 4, gameplay trailer Dec 5 during OWCS World Finals, launch trailer Dec 7 (per esports.gg).",
-   "url": "https://x.com/PlayOverwatch/status/2130067455452078229"
-  },
   {
    "name": "Overwatch Spotlight",
    "date": null,
@@ -72,6 +65,13 @@ window.OW_DATA={
    "verified": true,
    "note": "December 22 to 28, 2026 (official Season 6 overview, Dec 7 2026). Start and end times not stated.",
    "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows"
+  },
+  {
+   "name": "6v6 Role Queue Competitive mini-season",
+   "date": null,
+   "verified": true,
+   "note": "A limited-time test that brings 2-2-2 Role Queue to Competitive alongside 6v6 Open Queue and 5v5 Role Queue. The December 8 patch notes say it starts December 8 and ends January 4. Start and end times not stated.",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/"
   }
  ],
  "drives": [
@@ -89,36 +89,6 @@ window.OW_DATA={
    "source": "Blizzard: Crack the Case in Overwatch Season 6: Chasing Shadows",
    "url": "https://overwatch.blizzard.com/en-us/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
    "published": "2026-12-07"
-  },
-  {
-   "id": "comp-drive-s5-dec-2026",
-   "name": "Competitive Drives (Season 5)",
-   "kind": "Drive",
-   "desc": "Drives return with a Competitive track: earn up to 3,000 Competitive Points and a Signature. Reaching the fourth checkpoint lets you equip eligible Signatures from previous seasons. You can play this and the Quick Play track at the same time.",
-   "officialDates": "December 3 to 7, 2026",
-   "start": "2026-12-03T11:00:00-08:00",
-   "end": "2026-12-07T11:00:00-08:00",
-   "verified": false,
-   "assumption": "Blizzard gave dates only (December 3 to 7, 2026), with no start or end time or time zone. The 11 AM PT (PST) start and end are assumed from the first Drive with official times (Sept 4 to 7, 2026, 11 AM PT to 11 AM PT). The in-game timer is the final word.",
-   "note": "Blizzard doesn't call these Team Drives. @PlayOverwatch (Dec 3 2026 PT) again says Drives run 'now through Dec 7', still with no end time: https://x.com/PlayOverwatch/status/2128663169962799133",
-   "source": "Blizzard: Reign of Talon – S5 Midcycle Sets Up the Showdown",
-   "url": "https://overwatch.blizzard.com/en-us/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown/",
-   "published": "2026-11-03"
-  },
-  {
-   "id": "qp-drive-s5-dec-2026",
-   "name": "Quick Play Drives (Season 5)",
-   "kind": "Drive",
-   "desc": "Drives come to Quick Play for the first time, on a separate track: earn up to 3,000 Legacy Weapon Points. You can play this and the Competitive track at the same time.",
-   "officialDates": "December 3 to 7, 2026",
-   "start": "2026-12-03T11:00:00-08:00",
-   "end": "2026-12-07T11:00:00-08:00",
-   "verified": false,
-   "assumption": "Blizzard gave dates only (December 3 to 7, 2026), with no start or end time or time zone. The 11 AM PT (PST) start and end are assumed from the first Drive with official times (Sept 4 to 7, 2026, 11 AM PT to 11 AM PT). The in-game timer is the final word.",
-   "note": "Blizzard doesn't call these Team Drives. @PlayOverwatch (Dec 3 2026 PT) again says Drives run 'now through Dec 7', still with no end time: https://x.com/PlayOverwatch/status/2128663169962799133",
-   "source": "Blizzard: Reign of Talon – S5 Midcycle Sets Up the Showdown",
-   "url": "https://overwatch.blizzard.com/en-us/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown/",
-   "published": "2026-11-03"
   },
   {
    "id": "team-drive-s4-2026",
@@ -200,6 +170,37 @@ window.OW_DATA={
   "Custom game"
  ],
  "news": [
+  {
+   "id": "patch-1208-s6",
+   "type": "patch",
+   "title": "December 8 patch: Season 6 launches with Hudson, a knockback and mobility pass in 5v5, and a separate 6v6 balance overhaul",
+   "date": "2026-12-08",
+   "summary": "The Season 6: Chasing Shadows patch adds Hudson to the Damage roster (subrole: Specialist) and starts the four-week 6v6 Role Queue Competitive mini-season, which the notes say ends January 4. In pre-match Hero Bans, the Ban Phase drops to 15 seconds, the Preferred Hero Phase to 5 seconds, and a negative vote against a teammate’s Preferred Hero goes from -3 to -5. In 5v5, Blizzard reduced or removed many minor knockback effects (Quick Melee knockback removed) and cut several mobility bonuses from perks. Notable 5v5 changes: Wrecking Ball’s Adaptive Barrier major perk is removed, Steamroller moves up to major and Pack Rat returns as a minor perk; Winston’s Barrier Projector cooldown goes 10→11s and health 650→625; Mauga’s armor drops 150→125 while base health rises 425→450; Doomfist’s Hand Cannon reload goes 0.4→0.5s; Sombra’s Hotfix healing rate rises 25→30 per second; Moira’s Fade cooldown goes 6→7s; Brigitte’s Repair Pack cooldown goes 5→6s; Ana’s Headhunter perk now needs scoped shots for critical damage; Doctrine’s Shrouded Momentum cooldown goes 10→8s with less damage reduction and duration. Hero patch notes are now split by mode: in 6v6, health pools shrink across the roster, many damage and healing values drop, and the in-combat healing reduction goes from 30% to 10%. The patch also reworks Blizzard World (Hybrid) and adds Blackheart’s Revenge.",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/",
+   "source": "Blizzard patch notes (official, Dec 8 2026); balance summary from @PlayOverwatch (official, Dec 8 2026 PT): https://x.com/PlayOverwatch/status/2130381013389836667",
+   "heroes": [
+    "hudson",
+    "wrecking-ball",
+    "winston",
+    "mauga",
+    "doomfist",
+    "sombra",
+    "moira",
+    "brigitte",
+    "ana",
+    "doctrine"
+   ]
+  },
+  {
+   "id": "japan-allstars-fan-meeting",
+   "type": "esports",
+   "title": "Overwatch Japan All-Stars fan meeting and on-site watch party set for January 9, 2027 in Tsukuba",
+   "date": "2026-12-09",
+   "summary": "The official Japanese Overwatch account announced a fan meeting for Overwatch Japan All-Stars on Saturday, January 9, 2027, at Tsukuba International Congress Center, with a chance to meet players on the day. On Dec 9 it added that an on-site watch party will be held there, with MeLton and ta1yo taking part, and teased a guerrilla selection match by the two. Lottery sales for viewing tickets close December 12 at 23:59, and results go out from December 13 at 20:00 (time zone not stated).",
+   "url": "https://x.com/jpPlayOverwatch/status/2130240980959797284",
+   "source": "@jpPlayOverwatch on X (official, Dec 8 2026 PT); watch party post (Dec 9 2026 PT): https://x.com/jpPlayOverwatch/status/2130603374022447238",
+   "heroes": []
+  },
   {
    "id": "s6-overview-1207",
    "type": "event",
@@ -639,7 +640,7 @@ window.OW_DATA={
    "players": "Teams (see listing)",
    "desc": "Genji-based ball game: deflect the ball toward the opposing goal.",
    "source": "https://workshop.codes/11M60",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -651,7 +652,7 @@ window.OW_DATA={
    "players": "See listing",
    "desc": "Community ball-sport variant listed under Genji Ball searches.",
    "source": "https://workshop.codes/3XJAM",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -663,7 +664,7 @@ window.OW_DATA={
    "players": "See listing",
    "desc": "Ball-sport custom game listed on workshop.codes.",
    "source": "https://workshop.codes/49054",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -675,7 +676,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "Classic chaos: a lobby of Roadhogs hooking each other toward a pit.",
    "source": "https://workshop.codes/02Q8B",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -687,7 +688,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "A 2026 take on the 12 Hooks formula.",
    "source": "https://workshop.codes/A72HH",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -699,7 +700,7 @@ window.OW_DATA={
    "players": "Up to 12",
    "desc": "Lúcio boop variant of the hook-pit concept.",
    "source": "https://workshop.codes/6W6RS",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -711,7 +712,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course built on Ilios.",
    "source": "https://workshop.codes/0M3ZJ",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -723,7 +724,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course on Lijiang Tower.",
    "source": "https://workshop.codes/5XSV1",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -735,7 +736,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour course on Petra.",
    "source": "https://workshop.codes/8SVD1",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -747,7 +748,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Parkour on the Hanaoka map.",
    "source": "https://workshop.codes/9AE84",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -759,7 +760,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Movement-ability parkour challenges.",
    "source": "https://workshop.codes/6PVCT",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -771,7 +772,7 @@ window.OW_DATA={
    "players": "Solo / any",
    "desc": "Mix of aim targets and parkour jumps.",
    "source": "https://workshop.codes/2587X",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -783,7 +784,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Aim drills with configurable targets.",
    "source": "https://workshop.codes/12621",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -795,7 +796,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Popular community aim trainer.",
    "source": "https://workshop.codes/23VM2",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -807,7 +808,7 @@ window.OW_DATA={
    "players": "Solo / FFA",
    "desc": "Arena for hitscan practice.",
    "source": "https://workshop.codes/28X0X",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -819,7 +820,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Lightweight aim warm-up.",
    "source": "https://workshop.codes/37M8D",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -831,7 +832,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Projectile practice tuned for Wuyang.",
    "source": "https://workshop.codes/4JFM3",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -843,7 +844,7 @@ window.OW_DATA={
    "players": "Solo",
    "desc": "Practice hook timing.",
    "source": "https://workshop.codes/5H7SZ",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -855,7 +856,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Hide-and-seek party mode.",
    "source": "https://workshop.codes/2090H",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -867,7 +868,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Hide-and-seek variant.",
    "source": "https://workshop.codes/5PA1Y",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -879,7 +880,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Prop-hunt style hide-and-seek.",
    "source": "https://workshop.codes/9JD5G",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -891,7 +892,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Chase-style party mode.",
    "source": "https://workshop.codes/AJJY6",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -903,7 +904,7 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Dodgeball-like party game.",
    "source": "https://workshop.codes/1RGTB",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   },
@@ -915,12 +916,27 @@ window.OW_DATA={
    "players": "Group",
    "desc": "Casino minigames, built for chilling between matches.",
    "source": "https://workshop.codes/2A6CA",
-   "verified": "2026-12-08",
+   "verified": "2026-12-09",
    "status": "listed",
    "note": "Code taken from a workshop.codes listing on 2026-10-20; not tested in-game. Workshop codes can expire or be updated by authors."
   }
  ],
  "heroes": [
+  {
+   "id": "hudson",
+   "name": "Hudson",
+   "role": "damage",
+   "desc": "A private detective and local legend, Hudson will stop at nothing to uncover the truth. ",
+   "abilities": [
+    "Stakeout",
+    "Interrogator",
+    "Weatherproof",
+    "Roughhouse",
+    "High Line",
+    "Lights Out"
+   ],
+   "source": "https://overwatch.blizzard.com/en-us/heroes/hudson/"
+  },
   {
    "id": "doctrine",
    "name": "Doctrine",
